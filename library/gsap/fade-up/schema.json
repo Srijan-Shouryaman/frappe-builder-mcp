@@ -1,0 +1,38 @@
+{
+  "id": "fade-up",
+  "name": "Fade Up Reveal",
+  "description": "Smooth GPU-composited upward fade-in triggered on scroll.",
+  "surface": ["landing", "inner"],
+  "properties": {
+    "y": {
+      "type": "number",
+      "default": 32,
+      "description": "Initial vertical offset in pixels"
+    },
+    "duration": {
+      "type": "number",
+      "default": 0.75,
+      "description": "Animation duration in seconds"
+    },
+    "delay": {
+      "type": "number",
+      "default": 0,
+      "description": "Delay before starting in seconds"
+    },
+    "stagger": {
+      "type": "number",
+      "default": 0,
+      "description": "Optional stagger in seconds across direct children when > 0"
+    },
+    "ease": {
+      "type": "string",
+      "default": "power3.out",
+      "description": "GSAP easing curve"
+    },
+    "start": {
+      "type": "string",
+      "default": "top 85%",
+      "description": "ScrollTrigger start position"
+    }
+  }
+}

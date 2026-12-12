@@ -1,0 +1,28 @@
+{
+  "id": "parallax-y",
+  "name": "Vertical Scroll Parallax",
+  "description": "Scrubbed GPU transform parallax shift along the Y axis while scrolling through a section.",
+  "surface": ["landing"],
+  "properties": {
+    "speed": {
+      "type": "number",
+      "default": -60,
+      "description": "Total vertical pixel shift across the scroll range (negative moves upward faster)"
+    },
+    "scrub": {
+      "type": "number",
+      "default": 0.6,
+      "description": "ScrollTrigger scrub smoothing in seconds"
+    },
+    "start": {
+      "type": "string",
+      "default": "top bottom",
+      "description": "ScrollTrigger start position"
+    },
+    "end": {
+      "type": "string",
+      "default": "bottom top",
+      "description": "ScrollTrigger end position"
+    }
+  }
+}

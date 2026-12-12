@@ -1,0 +1,16 @@
+# Upstream Frappe Builder source kept as read-only local reference
+builder/
+
+# Local MCP state & secrets
+.env
+.fbmcp/
+
+# Python / uv artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
